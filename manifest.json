@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "YT Summarizer",
+  "version": "0.1.0",
+  "description": "긴 유튜브 영상의 자막을 추출해 핵심만 요약해 주는 확장 프로그램",
+  "permissions": ["sidePanel", "storage", "activeTab", "scripting"],
+  "host_permissions": ["https://www.youtube.com/*"],
+  "action": {
+    "default_title": "YT Summarizer 열기"
+  },
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "background": {
+    "service_worker": "src/background/index.ts",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/watch*"],
+      "js": ["src/content/index.ts"]
+    }
+  ]
+}
