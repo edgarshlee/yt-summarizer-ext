@@ -33,5 +33,4 @@ yt-summarizer-ext/
         └── gemini.ts         # Gemini API 호출 및 API 키 로컬 저장
 
 ## 실행 화면
-
-![YT Summarizer 실행 화면](./docs/screenshot.png)
+![YT Summarizer 실행 화면](./docs/screen.png)
