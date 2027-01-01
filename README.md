@@ -31,3 +31,7 @@ yt-summarizer-ext/
     │   └── index.ts          # 유튜브 페이지 자막(스크립트) 추출
     └── utils/
         └── gemini.ts         # Gemini API 호출 및 API 키 로컬 저장
+
+## 실행 화면
+
+![YT Summarizer 실행 화면](./docs/screenshot.png)
